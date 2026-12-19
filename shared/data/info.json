@@ -1,0 +1,140 @@
+{
+  "longitude": -119.765936,
+  "input_id": "e04eb3be-3838-4426-9103-bd62ee7da40d",
+  "link": "https://www.google.com/maps/place/Brandon+Garrett+Construction/data=!4m7!3m6!1s0x80945fc81e7e15e3:0xdc9017d8f31845ff!8m2!3d36.713819!4d-119.765936!16s%2Fg%2F1tct8zgy!19sChIJ4xV-HshflIAR_0UY89gXkNw?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+  "cid": "15893229305549309439",
+  "title": "Brandon Garrett Construction",
+  "categories": [
+    "General contractor"
+  ],
+  "category": "General contractor",
+  "address": "3492 E Church Ave, Fresno, CA 93725",
+  "open_hours": {
+    "Friday": [
+      "9 AM–4 PM"
+    ],
+    "Monday": [
+      "9 AM–4 PM"
+    ],
+    "Saturday": [
+      "Closed"
+    ],
+    "Sunday": [
+      "Closed"
+    ],
+    "Thursday": [
+      "9 AM–4 PM"
+    ],
+    "Tuesday": [
+      "9 AM–4 PM"
+    ],
+    "Wednesday": [
+      "9 AM–4 PM"
+    ]
+  },
+  "popular_times": {},
+  "web_site": "",
+  "phone": "(559) 485-8543",
+  "plus_code": "P67M+GJ Fresno, California",
+  "review_count": 2,
+  "review_rating": 5,
+  "reviews_per_rating": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 2
+  },
+  "latitude": 36.713819,
+  "longtitude": -119.765936,
+  "status": "",
+  "description": "",
+  "reviews_link": "",
+  "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhxSQwnFxu5Laaf2T0WVmosEz6UGa-KNRuEWqCYeZjsXcfWINRJW09AwDVk5nNwPkoFuUOf56xB34nTCIrQT4PBelITVITi8TUNPe7LpQ3pWXUxz3UwutHenQF6z-_TIaTf3I7I_Pijzdk=w408-h306-k-no",
+  "timezone": "America/Los_Angeles",
+  "price_range": "",
+  "data_id": "0x80945fc81e7e15e3:0xdc9017d8f31845ff",
+  "street_view_url": "",
+  "place_id": "ChIJ4xV-HshflIAR_0UY89gXkNw",
+  "images": [],
+  "reservations": null,
+  "order_online": null,
+  "menu": {
+    "link": "",
+    "source": ""
+  },
+  "owner": {
+    "id": "106198262913512913209",
+    "name": "Brandon Garrett Construction (Owner)",
+    "link": "https://www.google.com/maps/contrib/106198262913512913209"
+  },
+  "complete_address": {
+    "borough": "Roosevelt",
+    "street": "3492 E Church Ave",
+    "city": "Fresno",
+    "postal_code": "93725",
+    "state": "California",
+    "country": "US"
+  },
+  "credit_cards_accepted": null,
+  "about": [
+    {
+      "id": "accessibility",
+      "name": "Accessibility",
+      "options": [
+        {
+          "name": "Wheelchair accessible entrance",
+          "enabled": true
+        },
+        {
+          "name": "Wheelchair accessible parking lot",
+          "enabled": true
+        }
+      ]
+    }
+  ],
+  "user_reviews": [
+    {
+      "Name": "Alexandria Avendano",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjVsERMRYnKLhDmn_LeATpmFDg5pLFjYFTgCCWgxfjy41kEEaPSaBA=s120-c-rp-mo-ba12-br100",
+      "Rating": 5,
+      "Description": "The receptionist was very nice and understanding. She even offered me mints",
+      "Images": null,
+      "When": "5 years ago",
+      "review_id": "ChZDSUhNMG9nS0VJQ0FnSURLdDc3QURBEAE",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/111655592047859514200/reviews?hl=en-US",
+      "posted_at_unix_micros": 1621451760335952,
+      "updated_at_unix_micros": 1621451760335952,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "The receptionist was very nice and understanding. She even offered me mints",
+      "text_translated": "",
+      "published_at": "2021-05-19T19:16:00.335952Z"
+    },
+    {
+      "Name": "Jennifer Lagace",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjUDUJgdIJyrjmjDWyijz9DZx_tRjqbzQMujVZOLPkd5sFUoafiegA=s120-c-rp-mo-ba12-br100",
+      "Rating": 5,
+      "Description": "Always a great experience when working with them.",
+      "Images": null,
+      "When": "5 years ago",
+      "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNhOVktNDdBRRAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/101240909147245688526/reviews?hl=en-US",
+      "posted_at_unix_micros": 1628233328102876,
+      "updated_at_unix_micros": 1628233376116418,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Always a great experience when working with them.",
+      "text_translated": "",
+      "published_at": "2021-08-06T07:02:08.102876Z"
+    }
+  ],
+  "user_reviews_extended": null,
+  "emails": null
+}
